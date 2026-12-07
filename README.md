@@ -25,4 +25,4 @@ A beginner-friendly calculator built using Python.
 python calculator.py
 
 ## Author
-Thanu Basumatary
+Ankit Kumar Mahto
